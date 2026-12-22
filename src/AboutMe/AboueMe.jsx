@@ -32,7 +32,7 @@ export default function AboueMe() {
             <div className="about-card">
               <i class="bi bi-code-slash"></i>
               <p>Full Stack Developer</p>
-              <p>Currentlu Learning & Building</p>
+              <p>Currently Learning & Building</p>
             </div>
             <div className="about-card">
               <i class="bi bi-lightbulb-fill"></i>
