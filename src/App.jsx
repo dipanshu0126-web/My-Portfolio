@@ -2,6 +2,7 @@ import './App.css'
 import Home from './Home/Home.jsx'
 import AboutMe from "./AboutMe/AboueMe.jsx"
 import Skills from "./Skills/Skills.jsx"
+import Projects from "./Projects/Projects.jsx"
 
 function App() {
   return (
@@ -9,9 +10,9 @@ function App() {
     <Home />
     <AboutMe />
     <Skills />
-    {/* <Projects />
-    <Experience />
-    <Contact /> */}
+    <Projects />
+    {/* <Experience /> */}
+    {/* <Contact /> */}
     </>
   )
 }

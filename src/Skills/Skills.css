@@ -34,6 +34,7 @@ body {
     font-size: 3em;
     font-weight: 900;
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
 }
 
 .Title-text h3:hover {
@@ -145,27 +146,38 @@ body {
     width: 50%;
     background-color: #47A248;
 }
-
-.bi-filetype-html {
-    color: #E34F26;
+.skill-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 5px;
+    transition: 0.3s ease;
 }
 
-.bi-filetype-css {
-    color: #1572B6;
+.bars:hover .skill-logo {
+    transform: scale(1.1);
+}
+.bars {
+    position: relative;
 }
 
-.bi-filetype-js {
-    color: #F7DF1E;
+.skill-level {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    border: 1px solid #8EB69B;
+    border-radius: 20px;
+    padding: 7px 15px;
+    color: #8EB69B;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
 }
 
-.bi-filetype-jsx {
-    color: #61DAFB;
+.bars:hover .skill-level {
+    background-color: #163832;
+    color: #DAF1DE;
 }
-
-.bi-database {
-    color: #47A248;
-}
-
 @media (max-width: 900px) {
     .Skills-bar {
         grid-template-columns: repeat(2, 1fr);

@@ -1,5 +1,10 @@
 import React from "react";
 import "./Skills.css";
+import htmlLogo from "../assets/html .png";
+import cssLogo from "../assets/css.png";
+import jsLogo from "../assets/javascript.png";
+import reactLogo from "../assets/react.png";
+import mongoLogo from "../assets/mongodb..jpg";
 
 export default function Skills() {
   return (
@@ -17,7 +22,8 @@ export default function Skills() {
         </div>
         <div className="Skills-bar">
           <div className="bars">
-            <i className="bi bi-filetype-html"></i>
+          <span className="skill-level">Beginner</span>
+            <img src={htmlLogo} alt="HTML5" className="skill-logo" />
             <h4>HTML5</h4>
             <div className="progress-bar">
               <div className="HTML">
@@ -26,7 +32,8 @@ export default function Skills() {
             </div>
           </div>
           <div className="bars">
-            <i className="bi bi-filetype-css"></i>
+          <span className="skill-level">Beginner</span>
+            <img src={cssLogo} alt="CSS3" className="skill-logo" />
             <h4>CSS3</h4>
             <div className="progress-bar">
               <div className="CSS">
@@ -35,7 +42,8 @@ export default function Skills() {
             </div>
           </div>
           <div className="bars">
-            <i className="bi bi-filetype-js"></i>
+          <span className="skill-level">Beginner</span>
+            <img src={jsLogo} alt="JavaScript" className="skill-logo" />
             <h4>JAVASCRIPT</h4>
             <div className="progress-bar">
               <div className="JS">
@@ -44,7 +52,8 @@ export default function Skills() {
             </div>
           </div>
           <div className="bars">
-            <i className="bi bi-filetype-jsx"></i>
+          <span className="skill-level">Beginner</span>
+            <img src={reactLogo} alt="React" className="skill-logo" />
             <h4>REACT</h4>
             <div className="progress-bar">
               <div className="REACT">
@@ -53,7 +62,8 @@ export default function Skills() {
             </div>
           </div>
           <div className="bars">
-            <i className="bi bi-database"></i>
+          <span className="skill-level">Beginner</span>
+            <img src={mongoLogo} alt="MongoDB" className="skill-logo" />
             <h4>MONGO DB</h4>
             <div className="progress-bar">
               <div className="MONGODB">
