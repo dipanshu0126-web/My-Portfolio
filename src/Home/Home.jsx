@@ -48,7 +48,7 @@ export default function Home() {
               using React, JavaScript. I love turning ideas into real products.
             </p>
 
-            <a href="#projects" className="btn">
+            <a href="#Projects" className="btn">
               View My Work <i className="bi bi-arrow-right"></i>
             </a>
 
