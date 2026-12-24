@@ -16,7 +16,8 @@ body {
 }
 
 .Skills {
-    padding: 0px 100px 60px;
+    width: 100%;
+    padding: 0 clamp(20px, 7vw, 100px) 60px;
 }
 .Title-text{
     transition: 0.3s ease-in-out;
@@ -55,28 +56,24 @@ body {
 }
 
 .Skills-text h2 {
-    margin-top: 15px;
-    margin-bottom: 15px;
-    font-size: xx-large;
-    width: 15%;
-    max-width: 450px; font-size: clamp(28px, 3.5vw, 44px);
-    margin-left: 20px;
-    /* border: 2px solid white; */
+    margin: 15px 20px;
+    width: 45%;
+    max-width: 450px;
+    font-size: clamp(28px, 3.5vw, 44px);
 }
 
 .Skills-text p {
-    margin-top: 15px;
+    margin: 15px 30px 15px 0;
+    width: 45%;
     font-size: larger;
-    width: 30%;
-    margin-left: 15px;
 }
 
 .Skills-bar {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px;
     width: 100%;
-    margin-top: 5%;
+    margin-top: 40px;
 }
 
 .bars {
@@ -88,6 +85,9 @@ body {
     align-items: flex-start;
     gap: 15px;
     transition: 0.3s ease;
+}
+.bars {
+    min-width: 0;
 }
 
 .bars:hover {
@@ -180,36 +180,6 @@ body {
     background-color: #163832;
     color: #DAF1DE;
 }
-@media (max-width: 900px) {
-    .Skills-bar {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .Skills {
-        padding: 70px 40px;
-    }
-}
-
-@media (max-width: 600px) {
-    .Skills-bar {
-        grid-template-columns: 1fr;
-    }
-
-    .Skills {
-        padding: 60px 20px;
-    }
-
-    .Skills-text {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    .Skills-text h2,
-    .Skills-text p {
-        width: 100%;
-    }
-}
 
 .bars p {
     color: #a5c4a0;
@@ -240,69 +210,150 @@ body {
     border-color: #8EB69B;
 }
 
-@media (max-width: 900px) {
+/* Large Desktop - 1440px and above */
+@media (min-width: 1440px) {
     .Skills {
-        padding: 40px 40px 60px;
-    }
-
-    .Skills-text h2 {
-        width: auto;
-        max-width: 45%;
-        font-size: 1.6rem;
-    }
-
-    .Skills-text p {
-        width: auto;
-        max-width: 45%;
-        margin: 15px 20px 15px 0;
-        font-size: 1rem;
+        padding: 0 100px 70px;
     }
 
     .Skills-bar {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-        margin-top: 30px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
     }
 }
 
+/* Laptop - 1200px to 1439px */
+@media (max-width: 1439px) {
+    .Skills {
+        padding: 0 55px 60px;
+    }
+
+    .Skills-bar {
+        gap: 20px;
+    }
+
+    .bars {
+        padding: 18px;
+    }
+}
+
+/* Small Laptop - 901px to 1199px */
+@media (max-width: 1199px) {
+    .Skills {
+        padding: 0 40px 55px;
+    }
+
+    .Skills-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .Skills-text h2 {
+        font-size: 30px;
+    }
+
+    .Skills-text p {
+        font-size: 16px;
+    }
+
+    .skill-level {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Tablet - 601px to 900px */
+@media (max-width: 900px) {
+    .Skills {
+        padding: 0 30px 50px;
+    }
+
+    .Skills-text {
+        padding: 5px 10px;
+    }
+
+    .Skills-text h2 {
+        width: 45%;
+        font-size: 26px;
+        margin-left: 10px;
+    }
+
+    .Skills-text p {
+        width: 45%;
+        font-size: 15px;
+        margin-right: 10px;
+    }
+
+    .Skills-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 30px;
+    }
+
+    .bars {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .bars h4 {
+        font-size: 18px;
+    }
+
+    .bars p {
+        font-size: 18px;
+    }
+
+    .skill-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .small-titles {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+}
+
+/* Mobile - 600px and below */
 @media (max-width: 600px) {
     .Skills {
-        padding: 30px 16px 50px;
+        padding: 0 16px 45px;
     }
 
     .Title-text {
-        padding: 6px 14px;
+        padding: 8px 14px;
     }
 
     .Title-text h3 {
-        font-size: 1.8em;
+        font-size: 1.7rem;
     }
 
     .Skills-text {
         flex-direction: column;
         align-items: flex-start;
-        gap: 6px;
-        padding: 8px 14px 16px;
+        gap: 8px;
+        padding: 12px 14px 16px;
     }
 
     .Skills-text h2 {
         width: 100%;
-        max-width: none;
-        margin: 8px 0 0;
-        font-size: 1.5rem;
+        max-width: 100%;
+        font-size: 25px;
+        margin: 5px 0;
     }
 
     .Skills-text p {
         width: 100%;
-        max-width: none;
+        max-width: 100%;
+        font-size: 15px;
         margin: 0;
-        font-size: 1rem;
     }
 
     .Skills-bar {
         grid-template-columns: 1fr;
         gap: 16px;
-        margin-top: 24px;
+        margin-top: 25px;
     }
 
     .bars {
@@ -316,13 +367,22 @@ body {
     }
 
     .bars p {
-        font-size: 1.2rem;
+        font-size: 18px;
+    }
+
+    .bars h4 {
+        font-size: 18px;
+    }
+
+    .skill-logo {
+        width: 42px;
+        height: 42px;
     }
 
     .skill-level {
         top: 12px;
         right: 12px;
-        padding: 5px 12px;
+        padding: 5px 10px;
         font-size: 12px;
     }
 
@@ -333,8 +393,8 @@ body {
     }
 
     .learning {
-        font-size: 14px;
         padding: 8px 12px;
+        font-size: 14px;
     }
 
     .learning:hover {
@@ -342,49 +402,30 @@ body {
     }
 }
 
-@media (max-width: 1100px) {
+/* Small Mobile - 380px and below */
+@media (max-width: 380px) {
     .Skills {
-        padding: 45px 40px;
+        padding: 0 12px 40px;
     }
 
-    .Skills-bar {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
+    .Title-text h3 {
+        font-size: 1.5rem;
     }
 
     .Skills-text h2 {
-        width: auto;
-        max-width: 45%;
-        font-size: 28px;
+        font-size: 22px;
     }
 
-    .Skills-text p {
-        width: auto;
-        max-width: 45%;
-        margin-right: 20px;
-    }
-}
-
-@media (max-width: 600px) {
-    .Skills {
-        padding: 30px 16px 50px;
+    .bars {
+        padding: 14px;
     }
 
-    .Skills-bar {
-        grid-template-columns: 1fr;
+    .skill-level {
+        font-size: 11px;
+        padding: 5px 8px;
     }
 
-    .Skills-text {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 10px 14px 16px;
-        gap: 10px;
-    }
-
-    .Skills-text h2,
-    .Skills-text p {
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
+    .bars h4 {
+        font-size: 16px;
     }
 }

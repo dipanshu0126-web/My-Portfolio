@@ -52,26 +52,26 @@ body {
 }
 
 .Projects-text h2 {
-    margin-top: 15px;
-    margin-bottom: 15px;
-    font-size: xx-large;
-    width: 15%;
-    max-width: 450px; font-size: clamp(28px, 3.5vw, 44px);
-    margin-left: 20px;
-    /* border: 2px solid white; */
+    margin: 15px 20px;
+    width: 45%;
+    max-width: 450px;
+    font-size: clamp(28px, 3.5vw, 44px);
 }
-
 .Projects-text p {
-    margin-top: 15px;
-    font-size: larger;
-    width: 30%;
+    margin: 15px 30px 15px 0;
+    width: 45%;
     max-width: 380px;
-    margin-right: 50px;
+    font-size: larger;
 }
 .Project-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
+    width: 100%;
+}
+
+.project-card {
+    min-width: 0;
 }
 
 .project-card {
@@ -116,10 +116,12 @@ body {
 .Project-container h3{
     margin-top: 22px;
 }
-.tag{
-    padding: 5px 10px 5px;
-    width: 40%;
-    color: #8eb69b86;
+.tag {
+    width: fit-content;
+    padding: 5px 8px;
+    color: #8EB69B;
+    white-space: nowrap;
+    font-size: 15px;
 }
 .points{
     color: rgba(255, 255, 255, 0.673);
@@ -134,83 +136,6 @@ body {
     border: 2px solid white;
 }
 
-@media (max-width: 1024px) {
-    .Projects {
-        padding: 40px 40px 60px;
-    }
-
-    .Project-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .Projects-text h2 {
-        width: auto;
-        max-width: 350px;
-    }
-
-    .Projects-text p {
-        width: auto;
-        max-width: 320px;
-        margin-right: 20px;
-    }
-}
-
-@media (max-width: 640px) {
-    .Projects {
-        padding: 30px 16px 50px;
-    }
-
-    .Title-text {
-        padding: 6px 14px;
-    }
-
-    .Title-text h3 {
-        font-size: 1.8em;
-    }
-
-    .Projects-text {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 6px;
-        padding: 6px 14px 16px;
-    }
-
-    .Projects-text h2 {
-        width: 100%;
-        max-width: none;
-        margin: 10px 0 0;
-        font-size: 1.6rem;
-    }
-
-    .Projects-text p {
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        font-size: 1rem;
-    }
-
-    .Project-container {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .project-img {
-        height: 190px;
-    }
-
-    .project-card:hover {
-        transform: none;
-    }
-
-    .actions {
-        flex-wrap: wrap;
-    }
-
-    .actions .btn {
-        flex: 1;
-        text-align: center;
-    }
-}
 .kind,
 .kind-group,
 .tag {
@@ -218,48 +143,177 @@ body {
     max-width: 100%;
 }
 
-@media (max-width: 1200px) {
+/* Large Desktop - 1440px and above */
+@media (min-width: 1440px) {
+    .Projects {
+        padding: 60px 100px;
+    }
+
+    .Project-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+    }
+}
+
+/* Laptop - 1200px to 1439px */
+@media (max-width: 1439px) {
+    .Projects {
+        padding: 50px 55px;
+    }
+
+    .Project-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .project-img {
+        height: 190px;
+    }
+}
+
+/* Small Laptop - 1025px to 1199px */
+@media (max-width: 1199px) {
     .Projects {
         padding: 45px 40px;
     }
 
     .Project-container {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .Projects-text h2 {
+        font-size: 30px;
+    }
+
+    .Projects-text p {
+        font-size: 16px;
+    }
+}
+
+/* Tablet - 641px to 900px */
+@media (max-width: 900px) {
+    .Projects {
+        padding: 40px 30px;
+    }
+
+    .Project-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .project-card {
+        padding: 12px;
+    }
+
+    .project-img {
+        height: 180px;
+    }
+
+    .Projects-text {
+        padding: 5px 10px;
+    }
+
+    .Projects-text h2 {
+        width: 45%;
+        font-size: 27px;
+        margin-left: 10px;
+    }
+
+    .Projects-text p {
+        width: 45%;
+        font-size: 15px;
+        margin-right: 10px;
+    }
+}
+
+/* Mobile - 640px and below */
+@media (max-width: 640px) {
+    .Projects {
+        padding: 30px 16px 50px;
+    }
+
+    .Title-text {
+        padding: 8px 14px;
+    }
+
+    .Title-text h3 {
+        font-size: 1.7rem;
+    }
+
+    .Projects-text {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 14px 16px;
+    }
+
+    .Projects-text h2 {
+        width: 100%;
+        max-width: 100%;
+        font-size: 25px;
+        margin: 5px 0;
+    }
+
+    .Projects-text p {
+        width: 100%;
+        max-width: 100%;
+        font-size: 15px;
+        margin: 0;
+    }
+
+    .Project-container {
+        grid-template-columns: 1fr;
         gap: 18px;
     }
 
     .project-card {
-        min-width: 0;
+        padding: 14px;
+        margin-top: 15px;
+    }
+
+    .project-img {
+        height: 200px;
+    }
+
+    .project-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .actions a {
+        margin: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .Projects {
+        padding: 25px 12px 40px;
+    }
+
+    .Title-text h3 {
+        font-size: 1.5rem;
     }
 
     .Projects-text h2 {
-        width: auto;
-        max-width: 45%;
+        font-size: 22px;
     }
 
-    .Projects-text p {
-        width: auto;
-        max-width: 45%;
-        margin-right: 20px;
-    }
-}
-
-@media (max-width: 850px) {
-    .Project-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .project-card {
+        padding: 10px;
     }
 
-    .Projects {
-        padding: 40px 30px;
-    }
-}
-
-@media (max-width: 640px) {
-    .Project-container {
-        grid-template-columns: 1fr;
+    .project-img {
+        height: 170px;
     }
 
-    .Projects {
-        padding: 30px 16px 50px;
+    .actions a {
+        font-size: 13px;
     }
 }
