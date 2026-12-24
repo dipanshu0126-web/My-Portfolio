@@ -102,7 +102,7 @@ body {
 .kind{
     border: 2px solid #8EB69B;
     border-radius: 10px;
-    padding: 5px 15px 5px;
+    padding: 5px 18px 5px;
     width: 40%;
     color: #8EB69B;
 }
@@ -134,7 +134,8 @@ body {
     border: 2px solid white;
 }
 
-@media (max-width: 1100px) {
+/* Tablet */
+@media (max-width: 1024px) {
     .Projects {
         padding: 40px 40px 60px;
     }
@@ -151,9 +152,11 @@ body {
     .Projects-text p {
         width: auto;
         max-width: 320px;
+        margin-right: 20px;
     }
 }
 
+/* Mobile */
 @media (max-width: 640px) {
     .Projects {
         padding: 30px 16px 50px;
@@ -198,7 +201,7 @@ body {
     }
 
     .project-card:hover {
-        transform: none;    /* mobile par hover ka jump nahi chahiye */
+        transform: none;
     }
 
     .actions {
@@ -209,4 +212,10 @@ body {
         flex: 1;
         text-align: center;
     }
+}
+.kind,
+.kind-group,
+.tag {
+    width: fit-content;
+    max-width: 100%;
 }
