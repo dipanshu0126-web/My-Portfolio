@@ -166,11 +166,14 @@ body {
 .tags {
     width: fit-content;
     max-width: 100%;
-    padding: 5px 5px;
+    padding: 5px 10px;
     color: #8EB69B;
-    white-space: nowrap;
-    font-size: 15px;
+    font-size: 17px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
 }
+
 
 .experience-right-div {
     flex: 1;
