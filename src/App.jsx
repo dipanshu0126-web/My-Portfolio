@@ -1,5 +1,5 @@
 import './App.css'
-import { Analytics } from "@vercel/analytics/next"
+
 import Home from './Home/Home.jsx'
 import AboutMe from "./AboutMe/AboueMe.jsx"
 import Skills from "./Skills/Skills.jsx"
@@ -9,7 +9,7 @@ import Experience from "./Experience/Experience.jsx"
 function App() {
   return (
     <>
-    <Analytics/>
+
     <Home />
     <AboutMe />
     <Skills />
