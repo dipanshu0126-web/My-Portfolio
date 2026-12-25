@@ -1,0 +1,652 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    background-color: #011616;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Experience {
+    padding: 45px clamp(20px, 7vw, 100px);
+}
+
+.Title-text {
+    transition: 0.3s ease-in-out;
+    border: 2px solid #163832;
+    border-radius: 20px;
+    padding: 10px 10px 10px;
+    margin-bottom: 20px;
+}
+
+.Title-text:hover {
+    border: 2px solid #8EB69B;
+    box-shadow: 1px 1px 10px #b6f2c0;
+}
+
+.Title-text h3 {
+    color: #a5c4a0;
+    font-size: 2em;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+}
+
+.Experience-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    border: 2px solid #163832;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+}
+
+.Experience-text:hover {
+    border: 2px solid #8EB69B;
+    box-shadow: 1px 1px 10px #b6f2c0;
+}
+
+.Experience-text h2 {
+    margin: 15px 20px;
+    width: 45%;
+    max-width: 450px;
+    font-size: clamp(28px, 3.5vw, 44px);
+}
+
+#para-1 {
+    margin: 15px 30px 15px 0;
+    width: 45%;
+    max-width: 380px;
+    font-size: larger;
+}
+
+.main-contant {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    margin-top: 35px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 20px;
+}
+
+.experience-left-div {
+    flex: 1.5;
+    min-width: 0;
+    border: 1px solid #235347;
+    border-radius: 18px;
+    padding: 55px 40px;
+    transition: 0.3s ease-in-out;
+}
+
+.experience-left-div:hover {
+    border-color: #8EB69B;
+    box-shadow: 0px 0px 60px #b6f2c075 inset;
+}
+.experience-left-div h1,
+#company-name,
+#text {
+    margin-left: 100px;
+}
+
+
+.experience-left-div i {
+    font-size: 30px;
+    border: 2px solid #8EB69B;
+    padding: 20px 20px;
+    color: black;
+    background-color: #97b4a0b6;
+    border-radius: 50%;
+}
+
+.date-of-exit {
+    border: 2px solid #8EB69B;
+    margin-left: 20px;
+    font-size: large;
+    padding: 10px 10px;
+    border-radius: 20px;
+    color: #8EB69B;
+}
+
+#company-name {
+    margin-left: 100px;
+    color: #a5c4a0;
+    font-size: large;
+}
+
+.experience-left-div h1 {
+    margin-left: 100px;
+}
+
+.experience-left-div h1 {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#text {
+    color: #bbdac6;
+    font-size: larger;
+    margin-left: 100px;
+}
+
+.responsibilities {
+    margin-top: 30px;
+}
+
+.responsibilities h5 {
+    color: #a5c4a0;
+    margin-left: 30px;
+}
+
+.responsibilities ul {
+    margin-top: 20px;
+}
+
+.responsibilities li {
+    font-size: larger;
+    color: #c9dcd0;
+    margin-left: 30px;
+    line-height: 1.5em;
+}
+
+.skill-tags {
+    margin-top: 30px;
+}
+
+.tags {
+    width: fit-content;
+    max-width: 100%;
+    padding: 5px 5px;
+    color: #8EB69B;
+    white-space: nowrap;
+    font-size: 15px;
+}
+
+.experience-right-div {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.education-card {
+    width: 100%;
+    border: 1px solid #235347;
+    border-radius: 20px;
+    padding: 30px 20px 20px;
+    transition: 0.3s ease-in-out;
+}
+
+.education-card:hover {
+    border-color: #8EB69B;
+    box-shadow: 0px 0px 40px #b6f2c075 inset;
+}
+
+.education-card i {
+    font-size: 30px;
+    border: 2px solid #8EB69B;
+    padding: 10px 10px;
+    color: black;
+    background-color: #97b4a0b6;
+    border-radius: 50%;
+}
+
+.edu {
+    display: inline-block;
+    padding: 10px 25px;
+    border: 1px solid #8eb69b;
+    border-radius: 30px;
+    color: #8eb69b;
+    text-transform: uppercase;
+
+}
+
+.education-card h1 {
+    font-size: larger;
+    margin-top: 20px;
+    margin-left: 75px;
+}
+
+.college-name {
+    font-size: 16px;
+    margin-left: 75px;
+    color: #a5c4a0;
+}
+
+.education-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-left: 40px;
+    color: #bbdac6;
+    overflow-wrap: anywhere;
+}
+
+.why-it-matters {
+    border: 1px solid #235347;
+    border-radius: 25px;
+    padding: 20px 10px 20px;
+    transition: 0.3s ease-in-out;
+}
+
+.why-it-matters:hover {
+    border-color: #8EB69B;
+    box-shadow: 0px 0px 50px #b6f2c075 inset;
+}
+
+.why-title {
+    color: #8eb69b;
+    letter-spacing: 3px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.why-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-left: 75px;
+    margin-left: 20px;
+    color: #bbdac6;
+}
+
+.all-tags {
+    display: flex;
+    gap: 10px;
+}
+
+.tags-2 {
+    flex: 1;
+    padding: 15px 0px 5px;
+    text-align: center;
+}
+
+.tags-2 h2 {
+    color: #8eb69b;
+    font-size: 36px;
+}
+
+.tags-2 p {
+    color: #b6c9c0;
+    font-size: 18px;
+}
+
+@media (min-width: 1440px) {
+
+    .Experience {
+        padding: 45px 100px;
+    }
+
+    .main-contant {
+        gap: 25px;
+    }
+
+    .experience-left-div {
+        padding: 55px 40px;
+    }
+}
+
+@media (max-width: 1439px) {
+
+    .Experience {
+        padding: 40px 6vw;
+    }
+
+    .experience-left-div {
+        padding: 40px 30px;
+    }
+
+    .experience-left-div h1,
+    #company-name,
+    #text {
+        margin-left: 85px;
+    }
+
+    .education-card {
+        padding: 25px 18px;
+    }
+
+    .education-description {
+        font-size: 16px;
+    }
+
+    .why-description {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1199px) {
+
+    .Experience {
+        padding: 35px 35px;
+    }
+
+    .main-contant {
+        gap: 15px;
+    }
+
+    .experience-left-div {
+        padding: 35px 22px;
+    }
+
+    .experience-left-div h1,
+    #company-name,
+    #text {
+        margin-left: 70px;
+    }
+
+    .experience-left-div h1 {
+        font-size: 25px;
+    }
+
+    .date-of-exit {
+        font-size: 15px;
+        padding: 8px;
+        margin-left: 12px;
+    }
+
+    .responsibilities li {
+        font-size: 16px;
+    }
+
+    .education-card {
+        padding: 25px 15px;
+    }
+
+    .education-card h1,
+    .college-name {
+        margin-left: 65px;
+    }
+
+    .education-description {
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .tags-2 h2 {
+        font-size: 28px;
+    }
+
+    .tags-2 p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .Experience {
+        padding: 30px 30px;
+    }
+
+    .Experience-text h2 {
+        width: 45%;
+        font-size: 30px;
+    }
+
+    #para-1 {
+        width: 45%;
+        font-size: 16px;
+    }
+
+    .main-contant {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .experience-left-div,
+    .experience-right-div {
+        width: 100%;
+        flex: unset;
+    }
+
+    .experience-left-div {
+        padding: 40px 35px;
+    }
+
+    .experience-right-div {
+        flex-direction: row;
+        align-items: stretch;
+        flex-wrap: wrap;
+    }
+
+    .education-card,
+    .why-it-matters {
+        flex: 1 1 300px;
+    }
+
+    .education-description {
+        margin-left: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .Experience {
+        padding: 25px 20px;
+    }
+
+    .Title-text h3 {
+        font-size: 25px;
+    }
+
+    .Experience-text {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .Experience-text h2 {
+        width: 100%;
+        margin: 5px 0 10px;
+        font-size: 28px;
+    }
+
+    #para-1 {
+        width: 100%;
+        margin: 5px 0;
+        font-size: 16px;
+    }
+
+    .experience-left-div {
+        padding: 30px 20px;
+    }
+
+    .experience-left-div i {
+        font-size: 24px;
+        padding: 15px;
+    }
+
+    .date-of-exit {
+        font-size: 13px;
+        padding: 7px 10px;
+        margin-left: 10px;
+    }
+
+    .experience-left-div h1,
+    #company-name,
+    #text {
+        margin-left: 0;
+    }
+
+    .experience-left-div h1 {
+        font-size: 23px;
+        margin-top: 20px;
+    }
+
+    #company-name {
+        font-size: 15px;
+    }
+
+    #text {
+        font-size: 16px;
+    }
+
+    .responsibilities h5 {
+        margin-left: 10px;
+    }
+
+    .responsibilities li {
+        margin-left: 25px;
+        font-size: 15px;
+    }
+
+    .tags {
+        font-size: 14px;
+    }
+
+    .experience-right-div {
+        flex-direction: column;
+    }
+
+    .education-card {
+        padding: 25px 20px;
+    }
+
+    .education-card h1,
+    .college-name {
+        margin-left: 0;
+    }
+
+    .education-card h1 {
+        font-size: 21px;
+    }
+
+    .education-description {
+        margin-left: 0;
+        font-size: 15px;
+    }
+
+    .why-description {
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .all-tags {
+        gap: 5px;
+    }
+
+    .tags-2 {
+        flex: 1 1 40%;
+    }
+
+    .tags-2 h2 {
+        font-size: 25px;
+    }
+
+    .tags-2 p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .Experience {
+        padding: 20px 15px;
+    }
+
+    .Experience-text h2 {
+        font-size: 24px;
+    }
+
+    .experience-left-div {
+        padding: 25px 15px;
+    }
+
+    .experience-left-div i {
+        font-size: 20px;
+        padding: 12px;
+    }
+
+    .date-of-exit {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+
+    .experience-left-div h1 {
+        font-size: 21px;
+    }
+
+    .responsibilities li {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .tags {
+        font-size: 13px;
+        padding: 5px 7px;
+    }
+
+    .education-card {
+        padding: 22px 15px;
+    }
+
+    .education-card i {
+        font-size: 24px;
+    }
+
+    .edu {
+        font-size: 12px;
+        padding: 8px 15px;
+    }
+
+    .why-title {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    .tags-2 h2 {
+        font-size: 22px;
+    }
+
+    .tags-2 p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .Experience {
+        padding: 18px 12px;
+    }
+
+    .experience-left-div {
+        padding: 20px 12px;
+    }
+
+    .experience-left-div h1 {
+        font-size: 19px;
+    }
+
+    .date-of-exit {
+        font-size: 11px;
+        margin-left: 5px;
+    }
+
+    .responsibilities li {
+        font-size: 13px;
+    }
+
+    .education-description,
+    .why-description {
+        font-size: 14px;
+    }
+
+    .all-tags {
+        gap: 3px;
+    }
+
+    .tags-2 h2 {
+        font-size: 19px;
+    }
+}
