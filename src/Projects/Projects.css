@@ -19,17 +19,20 @@ body {
 .Projects {
     padding: 55px clamp(20px, 7vw, 100px);
 }
-.Title-text{
+
+.Title-text {
     transition: 0.3s ease-in-out;
-    border:2px solid #163832;
+    border: 2px solid #163832;
     border-radius: 20px;
     padding: 10px 10px 10px;
     margin-bottom: 20px;
 }
-.Title-text:hover{
-        border: 2px solid #8EB69B;
+
+.Title-text:hover {
+    border: 2px solid #8EB69B;
     box-shadow: 1px 1px 10px #b6f2c0;
 }
+
 .Title-text h3 {
     color: #a5c4a0;
     font-size: 2em;
@@ -37,16 +40,18 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     margin-top: 5px;
 }
+
 .Projects-text {
     display: flex;
     align-items: center;
     justify-content: space-between;
     color: white;
-    border:2px solid #163832;
+    border: 2px solid #163832;
     border-radius: 20px;
     transition: 0.3s ease-in-out;
 }
-.Projects-text:hover{
+
+.Projects-text:hover {
     border: 2px solid #8EB69B;
     box-shadow: 1px 1px 10px #b6f2c0;
 }
@@ -57,12 +62,14 @@ body {
     max-width: 450px;
     font-size: clamp(28px, 3.5vw, 44px);
 }
+
 .Projects-text p {
     margin: 15px 30px 15px 0;
     width: 45%;
     max-width: 380px;
     font-size: larger;
 }
+
 .Project-container {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -99,23 +106,27 @@ body {
     border-radius: 14px;
     margin-bottom: 16px;
 }
-.kind{
+
+.kind {
     border: 2px solid #8EB69B;
     border-radius: 10px;
     padding: 5px 18px 5px;
     width: 40%;
     color: #8EB69B;
 }
-.kind-group{
+
+.kind-group {
     border: 2px solid #8EB69B;
     border-radius: 10px;
     padding: 5px 15px 5px;
     width: 55%;
     color: #8EB69B;
 }
-.Project-container h3{
+
+.Project-container h3 {
     margin-top: 22px;
 }
+
 .tag {
     width: fit-content;
     padding: 5px 8px;
@@ -123,16 +134,19 @@ body {
     white-space: nowrap;
     font-size: 15px;
 }
-.points{
+
+.points {
     color: rgba(255, 255, 255, 0.673);
     margin-top: 15px;
 }
-.actions a{
+
+.actions a {
     border: 2px solid #8EB69B;
     color: white;
     margin: 5px;
 }
-.actions a:hover{
+
+.actions a:hover {
     border: 2px solid white;
 }
 
@@ -317,6 +331,7 @@ body {
         font-size: 13px;
     }
 }
+
 .img-wrap {
     position: relative;
     cursor: pointer;
@@ -324,8 +339,15 @@ body {
     overflow: hidden;
     margin-bottom: 16px;
 }
-.img-wrap .project-img { margin-bottom: 0; transition: transform 0.4s; }
-.img-wrap:hover .project-img { transform: scale(1.07); }
+
+.img-wrap .project-img {
+    margin-bottom: 0;
+    transition: transform 0.4s;
+}
+
+.img-wrap:hover .project-img {
+    transform: scale(1.07);
+}
 
 .view-btn {
     position: absolute;
@@ -340,18 +362,23 @@ body {
     opacity: 0;
     transition: opacity 0.3s;
 }
-.img-wrap:hover .view-btn { opacity: 1; }
+
+.img-wrap:hover .view-btn {
+    opacity: 1;
+}
 
 .lightbox {
     position: fixed;
     inset: 0;
-    z-index: 2000;               /* navbar ke upar */
+    z-index: 2000;
+    /* navbar ke upar */
     background: rgba(1, 10, 8, 0.9);
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 20px;
 }
+
 .lightbox-box {
     width: min(1000px, 100%);
     max-height: 100%;
@@ -360,9 +387,17 @@ body {
     gap: 14px;
     color: white;
 }
-.lightbox-top { display: flex; justify-content: space-between; align-items: center; }
-.lb-close, .lightbox-nav button {
-    width: 44px; height: 44px;
+
+.lightbox-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lb-close,
+.lightbox-nav button {
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     border: 1px solid #8EB69B;
     background: transparent;
@@ -370,7 +405,13 @@ body {
     cursor: pointer;
     transition: 0.25s;
 }
-.lb-close:hover, .lightbox-nav button:hover { background: #8EB69B; color: #011616; }
+
+.lb-close:hover,
+.lightbox-nav button:hover {
+    background: #8EB69B;
+    color: #011616;
+}
+
 .lightbox-img {
     width: 100%;
     max-height: 70vh;
@@ -378,7 +419,20 @@ body {
     border: 1px solid #163832;
     border-radius: 14px;
 }
-.lightbox-nav { display: flex; justify-content: center; align-items: center; gap: 20px; }
+
+.lightbox-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 @media (hover: none) {
-    .view-btn { opacity: 1; inset: auto 10px 10px auto; padding: 6px 12px; border-radius: 20px; background: rgba(1,22,22,0.85); }
+    .view-btn {
+        opacity: 1;
+        inset: auto 10px 10px auto;
+        padding: 6px 12px;
+        border-radius: 20px;
+        background: rgba(1, 22, 22, 0.85);
+    }
 }

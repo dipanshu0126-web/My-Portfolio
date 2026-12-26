@@ -17,7 +17,7 @@ body {
 
 .Skills {
     width: 100%;
-    padding: 0 clamp(20px, 7vw, 100px) 60px;
+    padding: 60px clamp(20px, 7vw, 100px);
 }
 .Title-text{
     transition: 0.3s ease-in-out;
@@ -210,11 +210,12 @@ body {
     border-color: #8EB69B;
 }
 
-/* Large Desktop - 1440px and above */
 @media (min-width: 1440px) {
+@media (max-width: 600px) {
     .Skills {
-        padding: 0 100px 70px;
+        padding: 60px 16px 45px;
     }
+}
 
     .Skills-bar {
         grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -4,37 +4,6 @@ export default function Home() {
   return (
     <>
       <section className="Home" id="Home">
-        <div className="Home-contaner">
-          <div className="logo">
-            <a href="#Home"><img src="/PortfolioLogo.png" alt="Portfolio Logo" /></a>
-          </div>
-          <nav className="nav-bar">
-            <ul>
-              <li>
-                <a href="#Home">Home</a>
-              </li>
-              <li>
-                <a href="#About">About</a>
-              </li>
-              <li>
-                <a href="#Skills">Skills</a>
-              </li>
-              <li>
-                <a href="#Projects">Projects</a>
-              </li>
-              <li>
-                <a href="#Experience">Experience</a>
-              </li>
-              <li>
-                <a href="#Contact">Contact</a>
-              </li>
-            </ul>
-          </nav>
-<a href="#Contact" className="connect-btn">
-  Let's Connect <i className="bi bi-arrow-right"></i>
-</a>
-        </div>
-
         <main>
           <div className="left-div">
             <p>Hi, I'm</p>
