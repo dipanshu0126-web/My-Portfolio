@@ -5,60 +5,39 @@ import "bootstrap-icons/font/bootstrap-icons.css";
 import "./Contact.css";
 
 export default function Contact() {
-    const formRef = useRef();
+  const formRef = useRef();
 
-const [loading, setLoading] = useState(false);
-const [status, setStatus] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
 
-const sendEmail = (e) => {
-  e.preventDefault();
+  const sendEmail = async (e) => {
+    e.preventDefault();
 
-  setLoading(true);
-  setStatus("");
+    setLoading(true);
+    setStatus("");
 
-emailjs.sendForm(
-  import.meta.env.VITE_EMAIL_SERVICE_ID,
-  import.meta.env.VITE_EMAIL_TEMPLATE_ID,
-  formRef.current,
-  import.meta.env.VITE_EMAIL_PUBLIC_KEY
-)
-    .then(() => {
+    try {
+      await emailjs.sendForm(
+        import.meta.env.VITE_EMAIL_SERVICE_ID,
+        import.meta.env.VITE_EMAIL_TEMPLATE_ID,
+        formRef.current,
+        import.meta.env.VITE_EMAIL_PUBLIC_KEY
+      );
+
       setStatus("Message sent successfully! ❤️");
       formRef.current.reset();
-    })
-    .catch((error) => {
-      console.error(error);
-      setStatus("Message failed! Please try again.");
-    })
-    .finally(() => {
+
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+
+      setStatus(
+        `Message failed: ${error.text || error.message || "Unknown error"}`
+      );
+
+    } finally {
       setLoading(false);
-    });
-    const sendEmail = async (e) => {
-  e.preventDefault();
-
-  setLoading(true);
-  setStatus("");
-
-  try {
-    await emailjs.sendForm(
-      import.meta.env.VITE_EMAIL_SERVICE_ID,
-      import.meta.env.VITE_EMAIL_TEMPLATE_ID,
-      formRef.current,
-      import.meta.env.VITE_EMAIL_PUBLIC_KEY
-    );
-
-    setStatus("Message sent successfully! ❤️");
-    formRef.current.reset();
-
-  } catch (error) {
-    console.error("EmailJS Error:", error);
-    setStatus("Message failed! Please try again.");
-
-  } finally {
-    setLoading(false);
-  }
-};
-};
+    }
+  };
 
   return (
     <section className="Contact" id="Contact">
