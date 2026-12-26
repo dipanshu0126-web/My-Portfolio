@@ -6,7 +6,7 @@ export default function Home() {
       <section className="Home" id="Home">
         <div className="Home-contaner">
           <div className="logo">
-            <a href="/portfolio/src/Home"><img src="/PortfolioLogo.png" alt="My Profile" /></a>
+            <a href="#Home"><img src="/PortfolioLogo.png" alt="Portfolio Logo" /></a>
           </div>
           <nav className="nav-bar">
             <ul>
