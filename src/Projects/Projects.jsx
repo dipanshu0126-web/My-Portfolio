@@ -1,12 +1,44 @@
-import React from "react";
 import "./Projects.css";
+import React, { useState, useEffect } from "react";
 import amazonHero from "../assets/Amazon clone hero.png";
 import dailyHero from "../assets/daily quote.png";
 import fontstyloHero from "../assets/Fontstylo.png";
 import netflixHero from "../assets/Netflix clone hero.png";
 import "bootstrap-icons/font/bootstrap-icons.css";
 
+import netflix1 from "../assets/netflix-1-landing.jpg";
+import netflix2 from "../assets/netflix-2-reasons-trending.jpg";
+import netflix3 from "../assets/netflix-3-faq.jpg";
+import netflix4 from "../assets/netflix-4-login.jpg";
+import amazon1 from "../assets/amazon-1-home.jpg";
+import amazon2 from "../assets/amazon-2-categories.jpg";
+import amazon3 from "../assets/amazon-3-recommendations.jpg";
+import amazon4 from "../assets/amazon-4-signin.jpg";
+
 export default function Projects() {
+  const [gallery, setGallery] = useState(null); // kaunsa project khula hai
+  const [index, setIndex] = useState(0); // kaunsi image dikh rahi hai
+
+  const openGallery = (title, images) => {
+    setGallery({ title, images });
+    setIndex(0);
+  };
+  const closeGallery = () => setGallery(null);
+  const next = () => setIndex((i) => (i + 1) % gallery.images.length);
+  const prev = () =>
+    setIndex((i) => (i - 1 + gallery.images.length) % gallery.images.length);
+
+  // Esc aur arrow keys
+  useEffect(() => {
+    if (!gallery) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") closeGallery();
+      if (e.key === "ArrowRight") next();
+      if (e.key === "ArrowLeft") prev();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [gallery]);
   return (
     <section className="Projects" id="Projects">
       <div className="Title-text">
@@ -94,11 +126,21 @@ export default function Projects() {
         </div>
 
         <div className="project-card">
-          <img
-            src={amazonHero}
-            alt="Amazon Clone Hero Page"
-            className="project-img"
-          />
+          <div
+            className="img-wrap"
+            onClick={() =>
+              openGallery("Amazon Clone", [amazon1, amazon2, amazon3, amazon4])
+            }
+          >
+            <img
+              src={amazonHero}
+              alt="Amazon Clone Hero Page"
+              className="project-img"
+            />
+            <span className="view-btn">
+              <i className="bi bi-zoom-in"></i> View Screenshots
+            </span>
+          </div>
           <span className="kind">INDIVIDUAL</span>
           <h3>Amazon Clone</h3>
 
@@ -126,11 +168,26 @@ export default function Projects() {
         </div>
 
         <div className="project-card">
-          <img
-            src={netflixHero}
-            alt="Netflix Clone Hero Page"
-            className="project-img"
-          />
+          <div
+            className="img-wrap"
+            onClick={() =>
+              openGallery("Netflix Clone", [
+                netflix1,
+                netflix2,
+                netflix3,
+                netflix4,
+              ])
+            }
+          >
+            <img
+              src={netflixHero}
+              alt="Netflix Clone Hero Page"
+              className="project-img"
+            />
+            <span className="view-btn">
+              <i className="bi bi-zoom-in"></i> View Screenshots
+            </span>
+          </div>
           <span className="kind">INDIVIDUAL</span>
           <h3>Netflix Clone</h3>
 
@@ -158,6 +215,38 @@ export default function Projects() {
           </div>
         </div>
       </div>
+      {gallery && (
+        <div className="lightbox" onClick={closeGallery}>
+          <div className="lightbox-box" onClick={(e) => e.stopPropagation()}>
+            <div className="lightbox-top">
+              <h3>{gallery.title}</h3>
+              <button type="button" className="lb-close" onClick={closeGallery}>
+                <i className="bi bi-x-lg"></i>
+              </button>
+            </div>
+
+            <img
+              src={gallery.images[index]}
+              alt={gallery.title}
+              className="lightbox-img"
+            />
+
+            {gallery.images.length > 1 && (
+              <div className="lightbox-nav">
+                <button type="button" onClick={prev}>
+                  <i className="bi bi-arrow-left"></i>
+                </button>
+                <span>
+                  {index + 1} / {gallery.images.length}
+                </span>
+                <button type="button" onClick={next}>
+                  <i className="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </section>
   );
 }
