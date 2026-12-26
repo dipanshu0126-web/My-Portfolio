@@ -30,9 +30,9 @@ export default function Home() {
               </li>
             </ul>
           </nav>
-          <button type="button">
-            Let's Connect <i className="bi bi-arrow-right"></i>
-          </button>
+<a href="#Contact" className="connect-btn">
+  Let's Connect <i className="bi bi-arrow-right"></i>
+</a>
         </div>
 
         <main>

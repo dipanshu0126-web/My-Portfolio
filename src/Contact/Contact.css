@@ -1,0 +1,547 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    background-color: #011616;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Contact {
+    padding: 45px clamp(20px, 7vw, 100px);
+}
+
+.Title-text {
+    transition: 0.3s ease-in-out;
+    border: 2px solid #163832;
+    border-radius: 20px;
+    padding: 10px 10px 10px;
+    margin-bottom: 20px;
+}
+
+.Title-text:hover {
+    border: 2px solid #8EB69B;
+    box-shadow: 1px 1px 10px #b6f2c0;
+}
+
+.Title-text h3 {
+    color: #a5c4a0;
+    font-size: 2em;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+}
+
+.Contact-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    border: 2px solid #163832;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+}
+
+.Contact-text:hover {
+    border: 2px solid #8EB69B;
+    box-shadow: 1px 1px 10px #b6f2c0;
+}
+
+.Contact-text h2 {
+    margin: 15px 20px;
+    width: 45%;
+    max-width: 450px;
+    font-size: clamp(28px, 3.5vw, 44px);
+}
+
+#para-1 {
+    margin: 15px 30px 15px 0;
+    width: 45%;
+    max-width: 380px;
+    font-size: larger;
+}
+
+.main-content {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 25px;
+    width: 100%;
+}
+
+
+.contact-left {
+    flex: 0.9;
+    min-width: 0;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 0;
+}
+
+.links {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #163832;
+    color: #8EB69B;
+    padding: 20px 25px;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+    overflow-wrap: anywhere;
+}
+
+.links:hover {
+    transform: scale(1.05);
+    border: 2px solid #8EB69B;
+    box-shadow: 1px 1px 10px #b6f2c0;
+}
+
+#link-tag {
+    color: rgba(255, 255, 255, 0.575);
+    text-decoration: none;
+    font-size: larger;
+    transition: all 0.3s ease;
+}
+
+#link-tag:hover {
+    color: white;
+}
+
+#contact-icons {
+    font-size: 20px;
+    border: 2px solid #8EB69B;
+    padding: 5px 5px;
+    color: black;
+    background-color: #97b4a0b6;
+    border-radius: 50%;
+}
+
+.links h5 {
+    font-size: large;
+    margin-top: 15px;
+}
+
+.contact-right {
+    flex: 1.1;
+    min-width: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    margin-top: 0;
+}
+
+form {
+    width: 100%;
+    min-width: 0;
+    border: 2px solid #163832;
+    padding: 30px 35px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+form:hover{
+    border-color: #8EB69B;
+    box-shadow: 0px 0px 25px #b6f2c075 inset;
+}
+.contact-right h3{
+    color: white;
+}
+.contact-right p{
+    color: #8EB69B;
+}
+.user-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.user-input p {
+    margin-top: 12px;
+}
+input{
+    border:1px solid #8EB69B;
+    border-radius: 10px;
+    padding: 10px 10px;
+    background-color: transparent;
+    width: 100%;
+    min-width: 0;
+    color: #8EB69B;
+        transition: all 0.3s ease;
+}
+#subject{
+    margin-top: 20px;
+}
+#user-subject{
+    height: 55px;
+    font-size: large;
+}
+#message{
+    margin-top: 25px;
+}
+#user-message {
+    width: 100%;
+    height: 175px;
+    padding: 18px 22px;
+    background: #011616;
+    color: #8EB69B;
+    border: 1px solid #8EB69B;
+    border-radius: 18px;
+    font-size: 18px;
+    outline: none;
+    resize: none;
+    transition: all 0.3s ease;
+}
+
+#user-message::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+#user-message:focus {
+    border-color: white;
+}
+.contact-right button{
+    width: 100%;
+    font-size: larger;
+    font-weight: bolder;
+    height: 60px;
+    border-radius: 20px;
+    background-color: #8eb69bc6;
+    margin-top: 10px;
+    border: 1px solid #163832;
+    transition: 0.3s ease-in-out;
+}
+button:hover{
+    border: 1.5px solid white;
+    background-color: #8EB69B;
+}
+
+hr {
+    color: #8EB69B;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    color: #8EB69B;
+    padding: 5px 20px 0;
+}
+
+/* Large Screens - 1440px and above */
+@media (min-width: 1440px) {
+
+    .Contact {
+        padding: 45px 100px;
+    }
+
+    .main-content {
+        gap: 30px;
+    }
+
+    form {
+        padding: 35px 40px;
+    }
+}
+
+
+/* Laptop - 1200px to 1439px */
+@media (max-width: 1439px) {
+
+    .Contact {
+        padding: 40px 6vw;
+    }
+
+    .main-content {
+        gap: 20px;
+    }
+
+    .links {
+        padding: 20px;
+    }
+
+    form {
+        padding: 25px 30px;
+    }
+
+    #link-tag {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* Small Laptop - 992px to 1199px */
+@media (max-width: 1199px) {
+
+    .Contact {
+        padding: 35px;
+    }
+
+    .Contact-text h2 {
+        font-size: 32px;
+    }
+
+    #para-1 {
+        font-size: 16px;
+    }
+
+    .main-content {
+        gap: 15px;
+    }
+
+    .contact-left {
+        flex: 0.85;
+    }
+
+    .contact-right {
+        flex: 1.15;
+    }
+
+    .links {
+        padding: 18px;
+    }
+
+    #link-tag {
+        font-size: 15px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    .contact-right button {
+        height: 55px;
+    }
+}
+
+
+/* Tablet - 768px to 991px */
+@media (max-width: 991px) {
+
+    .Contact {
+        padding: 30px;
+    }
+
+    .Contact-text {
+        padding: 10px;
+    }
+
+    .Contact-text h2 {
+        font-size: 28px;
+        width: 50%;
+        margin: 10px;
+    }
+
+    #para-1 {
+        width: 45%;
+        margin: 10px;
+        font-size: 15px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-left,
+    .contact-right {
+        width: 100%;
+        flex: unset;
+    }
+
+    .contact-left {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .links {
+        padding: 20px;
+    }
+
+    form {
+        padding: 30px;
+    }
+}
+
+
+/* Mobile - 481px to 767px */
+@media (max-width: 767px) {
+
+    .Contact {
+        padding: 25px 20px;
+    }
+
+    .Title-text h3 {
+        font-size: 25px;
+    }
+
+    .Contact-text {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .Contact-text h2 {
+        width: 100%;
+        max-width: none;
+        margin: 5px 0 10px;
+        font-size: 27px;
+    }
+
+    #para-1 {
+        width: 100%;
+        max-width: none;
+        margin: 5px 0;
+        font-size: 15px;
+    }
+
+    .contact-left {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .links {
+        padding: 20px;
+    }
+
+    .links h5 {
+        font-size: 16px;
+    }
+
+    #link-tag {
+        font-size: 15px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    .contact-right h3 {
+        font-size: 22px;
+    }
+
+    .contact-right p {
+        font-size: 14px;
+    }
+
+    #user-subject {
+        font-size: 16px;
+    }
+
+    #user-message {
+        height: 150px;
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .contact-right button {
+        height: 52px;
+        font-size: 16px;
+    }
+
+    .footer {
+        padding: 5px 0;
+        font-size: 13px;
+    }
+}
+
+
+/* Small Mobile - 480px and below */
+@media (max-width: 480px) {
+
+    .Contact {
+        padding: 20px 15px;
+    }
+
+    .Contact-text h2 {
+        font-size: 24px;
+    }
+
+    .main-content {
+        margin-top: 20px;
+    }
+
+    .links {
+        padding: 18px 15px;
+    }
+
+    #contact-icons {
+        font-size: 18px;
+        padding: 5px;
+    }
+
+    #link-tag {
+        font-size: 14px;
+    }
+
+    form {
+        padding: 22px 15px;
+    }
+
+    .contact-right h3 {
+        font-size: 20px;
+    }
+
+    #user-message {
+        height: 140px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 12px;
+    }
+}
+
+
+/* Extra Small Mobile - 360px and below */
+@media (max-width: 360px) {
+
+    .Contact {
+        padding: 18px 12px;
+    }
+
+    .Contact-text h2 {
+        font-size: 22px;
+    }
+
+    .links {
+        padding: 15px 12px;
+    }
+
+    #link-tag {
+        font-size: 13px;
+    }
+
+    form {
+        padding: 20px 12px;
+    }
+
+    .contact-right h3 {
+        font-size: 18px;
+    }
+
+    .contact-right button {
+        font-size: 14px;
+        height: 48px;
+    }
+
+    .footer {
+        font-size: 11px;
+    }
+}
