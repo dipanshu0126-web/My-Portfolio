@@ -14,8 +14,8 @@ function App() {
   return (
     <>
     <ScrollProgress />
-    <NetworkBackground />
     <Header />
+    <NetworkBackground />
     <Home />
     <AboutMe />
     <Skills />
