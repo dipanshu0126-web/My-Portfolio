@@ -27,11 +27,19 @@ export default function Home() {
             </a>
 
             <div className="social-links">
-              <a href="https://github.com/dipanshu0126-web" target="_blank" rel="noreferrer">
+              <a
+                href="https://github.com/dipanshu0126-web"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <i className="bi bi-github"></i>
               </a>
 
-              <a href="https://www.linkedin.com/in/dipanshu-bhatia-5bb8293ab/" target="_blank" rel="noreferrer">
+              <a
+                href="https://www.linkedin.com/in/dipanshu-bhatia-5bb8293ab/"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <i className="bi bi-linkedin"></i>
               </a>
 

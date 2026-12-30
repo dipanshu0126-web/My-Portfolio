@@ -3,16 +3,22 @@
     margin: 0;
     box-sizing: border-box;
 }
+
 html {
     scroll-behavior: smooth;
 }
-html, body, #root {
+
+html,
+body,
+#root {
     min-height: 100%;
     background-color: #011616;
 }
+
 body {
     min-height: 100vh;
 }
+
 main {
     width: 100%;
     display: flex;
@@ -20,90 +26,104 @@ main {
     justify-content: space-between;
     gap: 60px;
 }
+
 .Home main {
     padding-top: 150px;
 }
+
 .left-div {
     flex: 1;
     min-width: 0;
     max-width: 600px;
 }
+
 .left-div p:first-child {
-  color: #a5c4a0;
-  font-size: 30px;
-  margin-bottom: 10px;
+    color: #a5c4a0;
+    font-size: 30px;
+    margin-bottom: 10px;
 }
+
 .left-div h1 {
-  font-size: clamp(55px, 9vw, 90px);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -3px;
-  margin-bottom: 18px;
-  color: white;
-  transition: 0.3s ease;
+    font-size: clamp(55px, 9vw, 90px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: 18px;
+    color: white;
+    transition: 0.3s ease;
 }
-.left-div h1:hover{      
+
+.left-div h1:hover {
     transform: translateY(-10px);
 }
+
 .left-div h2 {
-  color: #9cba96;
-  font-size: 32px;
-  font-weight: 500;
-  margin-bottom: 24px;
+    color: #9cba96;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 24px;
 }
+
 .left-div p:nth-of-type(2) {
-  color: #d1d9d3;
-  font-size: 20px;
-  line-height: 1.7;
-  margin-bottom: 30px;
+    color: #d1d9d3;
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 30px;
 }
+
 .left-div .btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  padding: 18px 28px;
-  margin-right: 20px;
-  margin-bottom: 25px;
-  border: 1px solid #91b48d;
-  border-radius: 15px;
-  color: #dce8dc;
-  text-decoration: none;
-  font-size: 17px;
-  transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 18px 28px;
+    margin-right: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #91b48d;
+    border-radius: 15px;
+    color: #dce8dc;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s ease;
 }
-.left-div .btn:first-of-type{
-  background-color: #9cbd98;
-  color: #00110f;
+
+.left-div .btn:first-of-type {
+    background-color: #9cbd98;
+    color: #00110f;
 }
+
 .left-div .btn:hover {
-  background-color: #b5d2af;
-  color: #00110f;
-  transform: translateY(-3px);
+    background-color: #b5d2af;
+    color: #00110f;
+    transform: translateY(-3px);
 }
+
 .social-links {
-  display: flex;
-  gap: 25px;
-  margin-top: 5px;
+    display: flex;
+    gap: 25px;
+    margin-top: 5px;
 }
+
 .social-links a {
-  width: 60px;
-  height: 60px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #52645e;
-  border-radius: 17px;
-  color: #e5eee4;
-  font-size: 25px;
-  text-decoration: none;
-  transition: 0.3s ease;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #52645e;
+    border-radius: 17px;
+    color: #e5eee4;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
 }
+
 .social-links a:hover {
-  background-color: #9cbd98;
-  color: #00110f;
-  transform: translateY(-4px);
+    background-color: #9cbd98;
+    color: #00110f;
+    transform: translateY(-4px);
 }
+
 .right-div {
     flex: 1;
     min-width: 0;
@@ -136,6 +156,7 @@ main {
         padding: 70px 100px;
     }
 }
+
 @media (max-width: 1439px) {
     .Home-contaner {
         padding: 18px 45px;
@@ -173,6 +194,7 @@ main {
         font-size: 17px;
     }
 }
+
 @media (max-width: 1024px) {
     .Home-contaner {
         padding: 15px 25px;
@@ -238,6 +260,7 @@ main {
         font-size: 21px;
     }
 }
+
 @media (max-width: 768px) {
     .Home-contaner {
         flex-wrap: wrap;
@@ -274,6 +297,7 @@ main {
         max-height: none;
     }
 }
+
 @media (max-width: 600px) {
     .Home-contaner {
         flex-direction: column;
@@ -349,6 +373,7 @@ main {
         max-width: 350px;
     }
 }
+
 @media (max-width: 380px) {
     .Home-contaner {
         padding: 15px 12px;
@@ -378,6 +403,7 @@ main {
         gap: 12px;
     }
 }
+
 @media (max-width: 768px) {
     .Home main {
         padding-top: 250px;
