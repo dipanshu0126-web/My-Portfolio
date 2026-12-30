@@ -238,6 +238,8 @@ hr {
     margin-top: 20px;
     color: #8EB69B;
     padding: 5px 20px 0;
+        width: 100%;
+    overflow-wrap: anywhere;
 }
 
 /* Large Screens - 1440px and above */
@@ -543,5 +545,20 @@ hr {
 
     .footer {
         font-size: 11px;
+    }
+}
+@media (hover: none) {
+    .links:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}
+#Contact {
+    scroll-margin-top: 110px;
+}
+
+@media (max-width: 767px) {
+    #Contact {
+        scroll-margin-top: 90px;
     }
 }

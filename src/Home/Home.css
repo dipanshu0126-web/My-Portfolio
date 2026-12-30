@@ -28,7 +28,7 @@ main {
 }
 
 .Home main {
-    padding-top: 150px;
+    padding-top: 100px;
 }
 
 .left-div {
@@ -262,10 +262,12 @@ main {
 }
 
 @media (max-width: 768px) {
-    .Home-contaner {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+.Home-contaner {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+}
 
     .nav-bar ul {
         gap: 18px;
@@ -299,11 +301,14 @@ main {
 }
 
 @media (max-width: 600px) {
-    .Home-contaner {
-        flex-direction: column;
-        padding: 20px 16px;
-        gap: 18px;
-    }
+.Home-contaner {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px 16px;
+    gap: 0;
+}
 
     .logo img {
         width: 60px;
@@ -406,18 +411,18 @@ main {
 
 @media (max-width: 768px) {
     .Home main {
-        padding-top: 250px;
+        padding-top: 130px;
     }
 }
 
 @media (max-width: 600px) {
     .Home main {
-        padding-top: 250px;
+        padding-top: 120px;
     }
 }
 
 @media (max-width: 380px) {
     .Home main {
-        padding-top: 250px;
+        padding-top: 10px;
     }
 }

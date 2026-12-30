@@ -79,9 +79,6 @@ body {
 
 .project-card {
     min-width: 0;
-}
-
-.project-card {
     display: flex;
     flex-direction: column;
     border: 2px solid #163832;
@@ -434,5 +431,14 @@ body {
         padding: 6px 12px;
         border-radius: 20px;
         background: rgba(1, 22, 22, 0.85);
+    }
+}
+#Projects {
+    scroll-margin-top: 110px;
+}
+
+@media (max-width: 640px) {
+    #Projects {
+        scroll-margin-top: 90px;
     }
 }
