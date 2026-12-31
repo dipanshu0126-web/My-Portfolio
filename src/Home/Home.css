@@ -130,6 +130,9 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+        position: relative;
+    z-index: 1;
+    
 }
 
 .right-div img {
@@ -138,6 +141,8 @@ main {
     max-height: 75vh;
     height: auto;
     object-fit: contain;
+        position: relative;
+    z-index: 1;
 }
 
 @media (min-width: 1440px) {

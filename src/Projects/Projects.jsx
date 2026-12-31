@@ -157,7 +157,7 @@ export default function Projects() {
 
           <div className="actions">
             <a
-              href="https://github.com/dipanshu0126-web/Amazon-Clone"
+              href="https://github.com/dipanshu0126-web/Amazon-Clone.git"
               target="_blank"
               rel="noreferrer"
               className="btn"
@@ -205,7 +205,7 @@ export default function Projects() {
 
           <div className="actions">
             <a
-              href="https://github.com/dipanshu0126-web/Netflix-Clone"
+              href="https://github.com/dipanshu0126-web/Netflix-Clone.git"
               target="_blank"
               rel="noreferrer"
               className="btn"

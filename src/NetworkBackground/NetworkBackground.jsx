@@ -95,14 +95,14 @@ export default function NetworkBackground() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      style={{
-        position: "fixed",
-        inset: 0,
-        width: "100%",
-        height: "100%",
-        zIndex: 9999,
-        pointerEvents: "none",
-      }}
+style={{
+    position: "fixed",
+    inset: 0,
+    width: "100%",
+    height: "100%",
+    zIndex: -1,
+    pointerEvents: "none",
+}}
     />
   );
 }

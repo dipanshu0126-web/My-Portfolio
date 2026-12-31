@@ -73,7 +73,9 @@ section {
     border: 1.5px solid #8eb69b;
     transition: 0.3s ease;
 }
-
+.connect-btn i{
+    margin-left: 10px;
+}
 .connect-btn:hover {
     background-color: #8eb69b1e;
     transform: translateY(-3px);
