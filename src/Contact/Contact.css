@@ -242,7 +242,6 @@ hr {
     overflow-wrap: anywhere;
 }
 
-/* Large Screens - 1440px and above */
 @media (min-width: 1440px) {
 
     .Contact {
@@ -258,8 +257,6 @@ hr {
     }
 }
 
-
-/* Laptop - 1200px to 1439px */
 @media (max-width: 1439px) {
 
     .Contact {
@@ -284,8 +281,6 @@ hr {
     }
 }
 
-
-/* Small Laptop - 992px to 1199px */
 @media (max-width: 1199px) {
 
     .Contact {
@@ -329,8 +324,6 @@ hr {
     }
 }
 
-
-/* Tablet - 768px to 991px */
 @media (max-width: 991px) {
 
     .Contact {
@@ -379,8 +372,6 @@ hr {
     }
 }
 
-
-/* Mobile - 481px to 767px */
 @media (max-width: 767px) {
 
     .Contact {
@@ -461,8 +452,6 @@ hr {
     }
 }
 
-
-/* Small Mobile - 480px and below */
 @media (max-width: 480px) {
 
     .Contact {
@@ -510,8 +499,6 @@ hr {
     }
 }
 
-
-/* Extra Small Mobile - 360px and below */
 @media (max-width: 360px) {
 
     .Contact {

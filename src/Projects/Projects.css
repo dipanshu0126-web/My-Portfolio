@@ -154,7 +154,6 @@ body {
     max-width: 100%;
 }
 
-/* Large Desktop - 1440px and above */
 @media (min-width: 1440px) {
     .Projects {
         padding: 60px 100px;
@@ -166,7 +165,6 @@ body {
     }
 }
 
-/* Laptop - 1200px to 1439px */
 @media (max-width: 1439px) {
     .Projects {
         padding: 50px 55px;
@@ -182,7 +180,6 @@ body {
     }
 }
 
-/* Small Laptop - 1025px to 1199px */
 @media (max-width: 1199px) {
     .Projects {
         padding: 45px 40px;
@@ -202,7 +199,6 @@ body {
     }
 }
 
-/* Tablet - 641px to 900px */
 @media (max-width: 900px) {
     .Projects {
         padding: 40px 30px;
@@ -238,7 +234,6 @@ body {
     }
 }
 
-/* Mobile - 640px and below */
 @media (max-width: 640px) {
     .Projects {
         padding: 30px 16px 50px;

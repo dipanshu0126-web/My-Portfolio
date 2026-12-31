@@ -217,7 +217,6 @@ body {
     }
 }
 
-/* Laptop - 1200px to 1439px */
 @media (max-width: 1439px) {
     .Skills {
         padding: 0 55px 60px;
@@ -232,7 +231,6 @@ body {
     }
 }
 
-/* Small Laptop - 901px to 1199px */
 @media (max-width: 1199px) {
     .Skills {
         padding: 0 40px 55px;
@@ -257,7 +255,6 @@ body {
     }
 }
 
-/* Tablet - 601px to 900px */
 @media (max-width: 900px) {
     .Skills {
         padding: 0 30px 50px;
@@ -310,7 +307,6 @@ body {
     }
 }
 
-/* Mobile - 600px and below */
 @media (max-width: 600px) {
     .Skills {
         padding: 0 16px 45px;
@@ -397,7 +393,6 @@ body {
     }
 }
 
-/* Small Mobile - 380px and below */
 @media (max-width: 380px) {
     .Skills {
         padding: 0 12px 40px;

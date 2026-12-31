@@ -197,8 +197,6 @@ section {
     }
 }
 
-/* Hamburger Menu */
-
 .hamburger {
     display: none;
     flex-direction: column;
@@ -217,8 +215,6 @@ section {
     transition: 0.3s ease;
 }
 
-/* Hamburger Animation */
-
 .hamburger.active span:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
 }
@@ -230,9 +226,6 @@ section {
 .hamburger.active span:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
 }
-
-/* Responsive Navbar */
-
 
 @media (max-width: 768px) {
 

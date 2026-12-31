@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
 import "./Header.css";
+import "bootstrap-icons/font/bootstrap-icons.css";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);

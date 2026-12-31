@@ -1,5 +1,6 @@
 import React from "react";
 import "./Experience.css";
+import "bootstrap-icons/font/bootstrap-icons.css";
 
 export default function Experience() {
   return (
